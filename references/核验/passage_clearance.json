@@ -1,0 +1,167 @@
+{
+  "blend": "Madao.blend",
+  "method": "逐帧船、门叶与液压装置包络，按高水位、降水、低水位三段对静态结构面片进行保守核验。不含植被实例、水体、材质位移、帧间运动模糊，供动画检查，不能用于实船通航。",
+  "passed": true,
+  "failures": [],
+  "scene": "04 ｜一线通航 · 下行演示",
+  "frames_checked": 2700,
+  "ship_m": {
+    "dimensions": [
+      95.0,
+      15.6,
+      19.415
+    ],
+    "start": [
+      -515.0,
+      37.0,
+      62.1
+    ],
+    "end": [
+      629.1829,
+      37.0,
+      35.0
+    ],
+    "draft": 3.35,
+    "air_draft": 16.065
+  },
+  "max_water_sync_error_m": {
+    "ship": 0.0,
+    "chamber": 5e-06,
+    "wells": 0.0,
+    "bollards": 0.0
+  },
+  "moving_clearances": {
+    "up_left": {
+      "distance_m": 9.7855,
+      "frame": 573,
+      "crossing_frames": [
+        573,
+        690
+      ],
+      "side_gap_m": 9.7855
+    },
+    "up_right": {
+      "distance_m": 9.7855,
+      "frame": 573,
+      "crossing_frames": [
+        573,
+        690
+      ],
+      "side_gap_m": 9.7855
+    },
+    "down_left": {
+      "distance_m": 9.5145,
+      "frame": 2063,
+      "crossing_frames": [
+        2063,
+        2206
+      ],
+      "side_gap_m": 9.5145
+    },
+    "down_right": {
+      "distance_m": 9.5145,
+      "frame": 2063,
+      "crossing_frames": [
+        2063,
+        2206
+      ],
+      "side_gap_m": 9.5145
+    },
+    "上闸首 · 一线右 · 高压油缸": {
+      "distance_m": 10.2336,
+      "frame": 594
+    },
+    "上闸首 · 一线右 · 活塞杆": {
+      "distance_m": 10.5057,
+      "frame": 589
+    },
+    "上闸首 · 一线左 · 高压油缸": {
+      "distance_m": 10.2336,
+      "frame": 594
+    },
+    "上闸首 · 一线左 · 活塞杆": {
+      "distance_m": 10.5057,
+      "frame": 589
+    },
+    "下闸首 · 一线右 · 高压油缸": {
+      "distance_m": 19.792,
+      "frame": 2088
+    },
+    "下闸首 · 一线右 · 活塞杆": {
+      "distance_m": 20.0225,
+      "frame": 2083
+    },
+    "下闸首 · 一线左 · 高压油缸": {
+      "distance_m": 19.792,
+      "frame": 2088
+    },
+    "下闸首 · 一线左 · 活塞杆": {
+      "distance_m": 20.0225,
+      "frame": 2083
+    }
+  },
+  "bollard_side_margin_m": 8.894,
+  "static_objects": 143,
+  "static_triangles": 2093430,
+  "static_clearances": {
+    "up": {
+      "above": {
+        "m": 3.65,
+        "object": "上闸首 · 双排箱梁与轨道.001"
+      },
+      "left": {
+        "m": 8.675,
+        "object": "临水防护及照明.002"
+      },
+      "right": {
+        "m": 8.675,
+        "object": "临水防护及照明.002"
+      },
+      "below": {
+        "m": 8.95,
+        "object": "上游门槛.001"
+      }
+    },
+    "drop": {
+      "right": {
+        "m": 8.675,
+        "object": "临水防护及照明.002"
+      },
+      "left": {
+        "m": 8.675,
+        "object": "临水防护及照明.002"
+      },
+      "below": {
+        "m": 5.65,
+        "object": "四区段出水孔与消能盖板.002"
+      }
+    },
+    "down": {
+      "above": {
+        "m": 13.7721,
+        "object": "双线船闸 · 2×75 m T 型刚构.001"
+      },
+      "left": {
+        "m": 9.156,
+        "object": "闸墙 · 镶嵌护舷与轨道.002"
+      },
+      "right": {
+        "m": 9.156,
+        "object": "闸墙 · 镶嵌护舷与轨道.002"
+      },
+      "below": {
+        "m": 5.65,
+        "object": "下游门槛.001"
+      }
+    }
+  },
+  "reference_clearances_m": {
+    "上闸首 · 双排箱梁与轨道": 3.65,
+    "下闸首 · 双排箱梁与轨道": 29.85,
+    "双线船闸 · 2×75 m T 型刚构": 13.7721,
+    "上游门槛": 8.95,
+    "下游门槛": 5.65,
+    "四区段出水孔与消能盖板": 5.65
+  },
+  "sha256": "4e093e82d905932bc01d15e285695134f1b44cdb5fc0629b3dbcc3e916383a79"
+}

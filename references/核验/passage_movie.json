@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "full_decode": true,
+  "file": "Madao-passage.mp4",
+  "sha256": "f31adcf27b0be81c14f81de22d801931d2a35c349319c52cf815ac27e628c7c1",
+  "bytes": 254752983,
+  "video": {
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1920,
+    "height": 1080,
+    "nb_frames": "2700",
+    "avg_frame_rate": "30/1",
+    "duration": "90.000000"
+  },
+  "audio": false,
+  "chapters": [
+    "01　接近马道",
+    "02　上游待闸",
+    "03　上闸首开启",
+    "04　驶近门槛",
+    "05　通过上闸首",
+    "06　闸内停稳",
+    "07　关闭上闸门",
+    "08　船随水降",
+    "09　省水池横剖",
+    "10　向下游泄水",
+    "11　下闸首开启",
+    "12　出闸起航",
+    "13　通过下闸首",
+    "14　穿过交通桥",
+    "15　关闭下闸门",
+    "16　下游回望"
+  ],
+  "decode_check": {
+    "gray_thumbnail_size": [
+      192,
+      108
+    ],
+    "frames": 2700,
+    "black_or_white_frames_except_fades": 0,
+    "chapter_timing_ok": true,
+    "longest_static_run_frames": 0,
+    "largest_noncut_changes": [
+      [
+        586,
+        13.3
+      ],
+      [
+        588,
+        13.275
+      ],
+      [
+        585,
+        13.274
+      ],
+      [
+        587,
+        13.244
+      ],
+      [
+        589,
+        13.211
+      ]
+    ],
+    "cut_changes": {
+      "196": 37.9,
+      "295": 43.687,
+      "463": 41.401,
+      "595": 48.103,
+      "742": 55.503,
+      "880": 48.003,
+      "1047": 50.269,
+      "1153": 61.022,
+      "1521": 59.242,
+      "1661": 68.613,
+      "1857": 57.193,
+      "2056": 61.849,
+      "2231": 49.575,
+      "2398": 49.375,
+      "2584": 54.05
+    },
+    "brightness_range_except_fades": [
+      51.71,
+      112.13
+    ]
+  },
+  "model_sha256": "9330b092c8f98388201ccbf21aeaee79af8bf86fa4c54af6cf622f20676d709f",
+  "render": "Blender 4.5.18 · Cycles OptiX · RTX 4060 Laptop GPU · 16 shots · 2700 native renders"
+}
