@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "sha256": "4e093e82d905932bc01d15e285695134f1b44cdb5fc0629b3dbcc3e916383a79",
+  "sha256": "9330b092c8f98388201ccbf21aeaee79af8bf86fa4c54af6cf622f20676d709f",
   "max_balance_error_m3": 2.3283064365386963e-10,
   "geometry_frames": 603,
   "cut_count": 16,

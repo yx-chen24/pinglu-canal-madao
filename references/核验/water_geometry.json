@@ -1,0 +1,29 @@
+{
+  "before": {
+    "objects": 585,
+    "mesh_counts": {
+      "01 ｜马道枢纽": 506,
+      "02 ｜闸室与三级省水池剖段": 26,
+      "03 ｜闸底出水孔与消能盖板分解": 12
+    },
+    "cameras": 40,
+    "geometry_sha256": "d718c51127012918794cbed2f53ffd006e4a2a482caa18588aa28fee3b008bba",
+    "file_sha256": "eddb010b0791f4a0d7ccf9a1394885e3c8eb3a1fd43509df8581c6f79741ff33"
+  },
+  "after": {
+    "objects": 585,
+    "mesh_counts": {
+      "01 ｜马道枢纽": 506,
+      "02 ｜闸室与三级省水池剖段": 26,
+      "03 ｜闸底出水孔与消能盖板分解": 12
+    },
+    "cameras": 40,
+    "geometry_sha256": "d718c51127012918794cbed2f53ffd006e4a2a482caa18588aa28fee3b008bba",
+    "file_sha256": "f51bc4326ef76860d1469b94e724d2f5c0bb63bca5edc1a8958edbf5e1718de7"
+  },
+  "diff": [],
+  "camera_match": true,
+  "scope": "对三个场景中除灯光以外对象的世界变换、网格顶点和拓扑、相机镜头参数逐项对比。只对比模型数据，不代表竣工测量。",
+  "from_source_matches_geometry": true,
+  "source_rebuild_geometry_sha256": "d718c51127012918794cbed2f53ffd006e4a2a482caa18588aa28fee3b008bba"
+}

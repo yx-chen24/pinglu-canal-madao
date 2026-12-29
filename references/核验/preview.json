@@ -1,0 +1,218 @@
+{
+  "passed": true,
+  "stage": false,
+  "file": "Madao.blend",
+  "sha256": "9330b092c8f98388201ccbf21aeaee79af8bf86fa4c54af6cf622f20676d709f",
+  "scene": "01 ｜马道枢纽",
+  "camera": "A ｜枢纽全景",
+  "engine": "CYCLES",
+  "mode": "RENDERED",
+  "projection": "CAMERA",
+  "device": "GPU",
+  "backend": "OPTIX",
+  "selected": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "visible": 546,
+  "top_level": [
+    [
+      "00 预设视角与光照",
+      true
+    ],
+    [
+      "04 门式启闭机",
+      true
+    ],
+    [
+      "06 马道枢纽大桥",
+      true
+    ],
+    [
+      "01 双线船闸",
+      true
+    ],
+    [
+      "13 助航与交通标牌 · 示意",
+      true
+    ],
+    [
+      "02 三级省水池",
+      true
+    ],
+    [
+      "08 各分区水面",
+      true
+    ],
+    [
+      "03 人字门与液压机构",
+      true
+    ],
+    [
+      "05 工作阀与管理建筑",
+      true
+    ],
+    [
+      "07 引航与泄水建筑",
+      true
+    ],
+    [
+      "09 内河集装箱船 · 比例参照",
+      true
+    ],
+    [
+      "10 远山与近岸工程边坡",
+      true
+    ],
+    [
+      "11 植被与绿化",
+      true
+    ],
+    [
+      "12 左岸村落 · 示意",
+      true
+    ]
+  ],
+  "addon": true,
+  "menu": true,
+  "panel": true,
+  "packed_files": 9,
+  "scene_world": true,
+  "scene_lights": true,
+  "passage": [
+    1,
+    295,
+    1153,
+    1340,
+    1520,
+    1521,
+    1661,
+    2056,
+    2700
+  ],
+  "installed_overview": true,
+  "switched": [
+    "W",
+    "W2",
+    "W3",
+    "X",
+    "X2",
+    "X3",
+    "Y",
+    "Y2",
+    "Y3",
+    "Z",
+    "J",
+    "B2",
+    "B",
+    "R",
+    "D",
+    "D2",
+    "D3",
+    "D4",
+    "O",
+    "O2",
+    "O3",
+    "O4",
+    "C",
+    "Q",
+    "K",
+    "T",
+    "E",
+    "P",
+    "A",
+    "F",
+    "G",
+    "H",
+    "L",
+    "M",
+    "N",
+    "I",
+    "S",
+    "U",
+    "V",
+    "V2",
+    "A"
+  ],
+  "reset_to_A": true,
+  "direct_open": {
+    "passed": true,
+    "stage": false,
+    "file": "Madao.blend",
+    "sha256": "9330b092c8f98388201ccbf21aeaee79af8bf86fa4c54af6cf622f20676d709f",
+    "scene": "01 ｜马道枢纽",
+    "camera": "A ｜枢纽全景",
+    "engine": "CYCLES",
+    "mode": "RENDERED",
+    "projection": "CAMERA",
+    "device": "GPU",
+    "backend": "OPTIX",
+    "selected": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU"
+    ],
+    "visible": 546,
+    "top_level": [
+      [
+        "00 预设视角与光照",
+        true
+      ],
+      [
+        "04 门式启闭机",
+        true
+      ],
+      [
+        "06 马道枢纽大桥",
+        true
+      ],
+      [
+        "01 双线船闸",
+        true
+      ],
+      [
+        "13 助航与交通标牌 · 示意",
+        true
+      ],
+      [
+        "02 三级省水池",
+        true
+      ],
+      [
+        "08 各分区水面",
+        true
+      ],
+      [
+        "03 人字门与液压机构",
+        true
+      ],
+      [
+        "05 工作阀与管理建筑",
+        true
+      ],
+      [
+        "07 引航与泄水建筑",
+        true
+      ],
+      [
+        "09 内河集装箱船 · 比例参照",
+        true
+      ],
+      [
+        "10 远山与近岸工程边坡",
+        true
+      ],
+      [
+        "11 植被与绿化",
+        true
+      ],
+      [
+        "12 左岸村落 · 示意",
+        true
+      ]
+    ],
+    "addon": true,
+    "menu": false,
+    "panel": false,
+    "packed_files": 9,
+    "scene_world": true,
+    "scene_lights": true
+  }
+}

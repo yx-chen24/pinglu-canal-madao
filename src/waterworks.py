@@ -260,7 +260,7 @@ def channels():
             _berth(path,p,end,s,h,z,base)
             # Pale return wall against the inclined approach. Guide fender bars
             # and exposed upper edge follow a true 1:6 line on both banks.
-            # Above-water finish on upstream main walls is blue-grey in the 
+            # Above-water finish on upstream main walls is blue-grey in the
             # dry June view as well as the November commissioning photograph.
             main=[(x,54*s),(p,83.5*s),(p,86*s),(x,57*s)]
             b.xy(conc,main,base-3,h-.14)

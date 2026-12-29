@@ -7,17 +7,23 @@ qa=root/'references'/'核验'
 if '--staging' in sys.argv:qa=qa/'调试'
 dest=qa if '--staging' in sys.argv else root/'output'
 (root/'references'/'核验').mkdir(parents=True,exist_ok=True)
+if '--check-cycle' in sys.argv:
+    qa=root/'_cycle';dest=qa
 bpy.ops.wm.open_mainfile(filepath=str(dest/'Madao.blend'))
 s=next(ss for ss in bpy.data.scenes if ss.name.startswith('01'))
 cut=next(ss for ss in bpy.data.scenes if ss.name.startswith('02'))
 expl=next(ss for ss in bpy.data.scenes if ss.name.startswith('03'))
 bpy.context.window.scene=s
-report={'sha256':hashlib.sha256((dest/'Madao.blend').read_bytes()).hexdigest(),'blender':bpy.app.version_string,'scenes':[q.name for q in bpy.data.scenes],'viewpoints':[q.name for q in bpy.data.objects if q.type=='CAMERA' and not q.get('passage_camera')],'mesh_checks':{},'units':'m'}
+report={'sha256':hashlib.sha256((dest/'Madao.blend').read_bytes()).hexdigest(),'blender':bpy.app.version_string,'scenes':[q.name for q in bpy.data.scenes],'viewpoints':[q.name for base in (s,cut,expl) for q in base.objects if q.type=='CAMERA' and not q.get('passage_camera')],'mesh_checks':{},'units':'m'}
 for passage in (q for q in bpy.data.scenes if q.name.startswith('04 ')):
     assert passage.camera and passage.camera.get('passage_camera')
     assert passage.frame_end==2700 and passage.render.fps==30
     report['passage']={'camera':passage.camera.name,'frames':passage.frame_end,
         'markers':len(passage.timeline_markers),'objects':len(passage.objects)}
+for other in (q for q in bpy.data.scenes if q.name.startswith(('05 ','06 '))):
+    assert other.camera and other.render.fps==30
+    assert other.frame_end==(6750 if other.name.startswith('05 ') else 5400)
+    report.setdefault('cycle',{})[other.name]=dict(camera=other.camera.name,frames=other.frame_end,objects=len(other.objects))
 for sc in (s,cut,expl):
     mesh=[o for o in sc.objects if o.type=='MESH']
     assert sc.camera and len(mesh)>5
@@ -157,7 +163,7 @@ assert len(scans)==9 and set(report['water']['packed_fields'])<=scans.keys() and
 expected=set('ABCDEFGHIJKLMNOPQRSTUVWXYZ')|{'W2','W3','X3','D4','Y2','Y3','V2','X2','O2','O3','O4','D2','B2','D3'}
 assert len(report['viewpoints'])==len(expected) and {n.split()[0] for n in report['viewpoints']}==expected,report['viewpoints']
 if '--local-gpu' in sys.argv:
-    assert all(sc.cycles.device=='GPU' for sc in bpy.data.scenes)
+    assert all(sc.cycles.device=='GPU' for sc in bpy.data.scenes if sc.render.engine=='CYCLES')
 assert s.unit_settings.scale_length==1
 assert not report.get('geometry_corrections')
 print(json.dumps(report,ensure_ascii=False))
@@ -222,4 +228,3 @@ if '--glb' in sys.argv:
     print('GLB re-imported meshes:',len(reloaded))
     report['glb']={'water_normals':sorted(portable),'embedded_images':len(j['images']),'sha256':hashlib.sha256(glb.read_bytes()).hexdigest(),'bytes':total,'reimported':len(reloaded),'meshes':len(j['meshes']),'materials':len(j['materials']),'source_blend':(dest/'Madao.blend').stat().st_size}
     (qa/'checks.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
-

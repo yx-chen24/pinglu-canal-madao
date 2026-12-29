@@ -439,7 +439,7 @@ def verge(ground,grade):
         tall=.27 if x<265 else .68
         push(x,y,U(.59,1.46)*tall*(1.+.226*k),k)
     # Short, bent grasses on the narrow verge of the upper left-bank road.
-    # Sample the very same segments as the sloping shoulder, and keep clear 
+    # Sample the very same segments as the sloping shoulder, and keep clear
     # of the drainage channel, marker and lamp pedestals.
     for i in range(21037):
         x=U(-160.95,189.84);y=U(212.75,217.24)

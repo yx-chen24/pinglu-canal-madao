@@ -193,7 +193,16 @@ def main():
     if '--static-only' not in sys.argv:
         from build_passage import attach
         attach()
+        if '--passage-only' not in sys.argv:
+            from build_cycle import engineering, exterior, patch
+            win=bpy.context.window
+            first=win.scene
+            engineering()
+            patch(exterior())
+            from build_cinema import attach_cinema
+            attach_cinema(with_sound='--mute' not in sys.argv)
+            win.scene=first
+            read.write('\n05 地下输水与双向过闸，06 双向通航外景，按菜单选择机位。\n')
     bpy.context.preferences.filepaths.save_version=0
     bpy.ops.wm.save_as_mainfile(filepath=str(out/'Madao.blend'),compress=True,relative_remap=False)
 if __name__=='__main__':main()
-

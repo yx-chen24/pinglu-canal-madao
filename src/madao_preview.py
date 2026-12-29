@@ -1,11 +1,11 @@
 """Local Blender 4.5 viewport helper. No code is loaded from the open .blend."""
 bl_info = {
-    "name": "Madao | 马道枢纽写实预览",
+    "name": "Madao | 马道枢纽视角、光影与通航",
     "author": "Madao project",
-    "version": (1, 0, 0),
+    "version": (2, 0, 0),
     "blender": (4, 5, 0),
-    "location": "3D View > 枢纽全景",
-    "description": "Open the local Madao model in Cycles rendered view and restore its overview on demand",
+    "location": "3D View > 核对视角 / 静态光影 / N > 马道",
+    "description": "为马道枢纽主工程提供预设视角、光影、地下输水及双向通航控制",
     "category": "3D View",
 }
 import bpy
@@ -18,6 +18,10 @@ _attempts = 0
 
 
 def is_target():
+    if __package__:
+        return (bool(bpy.data.filepath)
+                and os.path.basename(bpy.data.filepath).casefold() == 'madao.blend'
+                and any(s.name.startswith('01 ') and '马道枢纽' in s.name for s in bpy.data.scenes))
     return bool(bpy.data.filepath) and os.path.normcase(os.path.normpath(bpy.data.filepath)) == TARGET
 
 
@@ -67,6 +71,8 @@ def show_all(window):
 
 def restore(window, area):
     context = bpy.context
+    if window.screen.is_animation_playing:
+        bpy.ops.screen.animation_cancel(restore_frame=False)
     scene = next((s for s in bpy.data.scenes if s.name.startswith("01 ") and "马道枢纽" in s.name), None)
     if not scene:
         return False
@@ -86,7 +92,11 @@ def restore(window, area):
     space.camera = camera
     space.lock_camera = False
     space.clip_start = .1
-    space.clip_end = 7000
+    space.clip_end = 13500
+    if __package__:
+        from . import view_config, static_looks
+        view_config.apply(scene, camera, 'A')
+        static_looks.camera_mist(scene, 'A')
     space.overlay.show_overlays = False
     reg = space.region_3d
     reg.view_location = (0, 0, 50)
@@ -163,10 +173,22 @@ def register():
     bpy.utils.register_class(VIEW3D_OT_madao_overview)
     bpy.types.VIEW3D_MT_editor_menus.append(draw_overview)
     bpy.app.handlers.load_post.append(file_opened)
-    # Blender restricts bpy.data during startup registration. load_post follows registration.
+    # Registration can run before any file is accessible. Poll the active path at draw time.
+    if __package__:
+        from . import views
+        try:
+            views.register_ui()
+        except Exception:
+            bpy.app.handlers.load_post.remove(file_opened)
+            bpy.types.VIEW3D_MT_editor_menus.remove(draw_overview)
+            bpy.utils.unregister_class(VIEW3D_OT_madao_overview)
+            raise
 
 
 def unregister():
+    if __package__:
+        from . import views
+        views.unregister_ui()
     if bpy.app.timers.is_registered(preview):
         bpy.app.timers.unregister(preview)
     if file_opened in bpy.app.handlers.load_post:

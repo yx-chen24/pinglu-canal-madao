@@ -1,0 +1,26 @@
+{
+  "version": "v2.0.0",
+  "source_blend_sha256": "303bc544a1eea4cd7a11baea96ed23c70105f87771c9a4a0c4fb058cdeca9dcc",
+  "published_blend_sha256": "719478f5dea358b9047c04200d7a01ad1aea54333fa0e0b10f42d1ccc679f2ea",
+  "notes": "发布副本清理了路径信息。checks.json 记录原始工程。cine_verified.json 针对发布副本重新运行，与原工程比较 01 至 05 的场景及机位，验证 06 的水位、场景布置与音频。",
+  "plugin_sha256": "9ae350283ccec1dc3dc02b4d06fd59d23a512bba513ac1003ec7e06f9cb51e49",
+  "plugin_check": {
+    "blender": "4.5.18 LTS",
+    "styles": [
+      "晨雾",
+      "晴昼",
+      "夕照",
+      "夜景",
+      "原日光"
+    ],
+    "shots": [
+      "06",
+      "05",
+      "04",
+      "P",
+      "E",
+      "A"
+    ],
+    "passed": true
+  }
+}

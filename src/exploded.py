@@ -45,7 +45,7 @@ def exploded(s,settings,camera):
     lines=Batch()
     for i,(y,d) in enumerate(((28.5,Vector((0,-14.6,4.5))),(45.5,Vector((0,4.5,9.5))))):
         part(slab,covers,'分解图 · 消能盖板 '+str(i+1),y-4,y+4,tuple(d))
-        for x in (8.41,62.09):
+        for x in (10.5,60.):
             for j in (-1,1):
                 a=Vector((x,y+j*2.82,25.04))
                 for k in range(13):lines.tube(guide,a+d*k/13,a+d*(k+.48)/13,.044,6)
@@ -62,7 +62,7 @@ def exploded(s,settings,camera):
             lines.tube(ink,place(dest.x,v-1),place(dest.x,dest.y),.057,8)
             lines.tube(ivory,place(dest.x,dest.y,66.1),place(dest.x,dest.y,66.2),.43,14)
             lines.tube(guide,place(dest.x,dest.y,66.21),place(dest.x,dest.y,66.24),.29,14)
-        tag('消能盖板','抬起展示孔口',-35,25,(17.2,50,35.5))
+        tag('消能盖板','抬起展示孔口',-35,25,(19.5,50,35.5))
         tag('闸底出水孔','5.00 × 0.22 m',-35,-15,(28.5,28.5,25))
         tag('出水支廊道','5.0 × 5.5 m',35,13,(62.25,45.5,20))
         tag('纵支廊道','6.0 × 9.5 m',35,-17,(62.25,37,17.7))

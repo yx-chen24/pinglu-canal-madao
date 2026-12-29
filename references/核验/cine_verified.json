@@ -1,0 +1,141 @@
+{
+  "file": "719478f5dea358b9047c04200d7a01ad1aea54333fa0e0b10f42d1ccc679f2ea",
+  "scene_checks": {
+    "views": [
+      [
+        "A ｜枢纽全景",
+        "CAMERA",
+        "SOLID"
+      ]
+    ],
+    "01 ｜马道枢纽": [
+      "A ｜枢纽全景",
+      1,
+      250,
+      546,
+      "46bdec517de54b4525fbf0a656879fb05e21656617858fa8bde91afbc4d7ea63"
+    ],
+    "02 ｜闸室与三级省水池剖段": [
+      "E ｜省水池横剖",
+      1,
+      250,
+      28,
+      "3f146b82f5b389718126b25b770e8193080790d033028772b4d6a61ce2eb3975"
+    ],
+    "03 ｜闸底出水孔与消能盖板分解": [
+      "P ｜出水孔与消能盖板",
+      1,
+      250,
+      14,
+      "5fd040c2230d5db0bc44ef7c63c6f5e7e787c1e684028a03155a20d3a2b2eef8"
+    ],
+    "04 ｜一线通航 · 下行演示": [
+      "过闸演示 · 分镜相机",
+      1,
+      2700,
+      587,
+      "5361e6a4e49b4a93e6d52acf85adecd0bf6cf3a4506eb234c24764289bc1f1c4"
+    ],
+    "05 ｜地下输水 · 双向透视": [
+      "输水透视 · 自动机位",
+      1,
+      6750,
+      88,
+      "a7233634b387b4736e28b45f26817cbbd959ed982f9b09677f8877174f4c183f"
+    ]
+  },
+  "preserved_01_05": true,
+  "photo": {
+    "green": {
+      "阴坡低灌": 5620,
+      "向阳草灌": 7582,
+      "芒草与枯穗": 4710,
+      "林缘窄冠": 3425,
+      "林间新梢": 2653,
+      "远岭深林": 4681,
+      "远岭次生林": 3648
+    },
+    "walls": {
+      "materials": 5,
+      "slots": 258
+    },
+    "practical": {
+      "housings": 110,
+      "masts": 48,
+      "lights": 200,
+      "windows": 9
+    },
+    "packed_images": 9,
+    "operations": 20,
+    "ops_polygons": 37840,
+    "sun": {
+      "83": 4.25,
+      "220": 4.45,
+      "1400": 4.69,
+      "2300": 5.9,
+      "3140": 4.3,
+      "3800": 4.69,
+      "4530": 0.237,
+      "4866": 0.237,
+      "5350": 0.263
+    },
+    "wall_error_m": 0.0027771848509345887,
+    "planting_checks": {
+      "阴坡低灌": {
+        "count": 5620,
+        "min_clearance_m": 0.597,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      },
+      "向阳草灌": {
+        "count": 7582,
+        "min_clearance_m": 0.705,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      },
+      "芒草与枯穗": {
+        "count": 4710,
+        "min_clearance_m": 0.336,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      },
+      "林缘窄冠": {
+        "count": 3425,
+        "min_clearance_m": 2.225,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      },
+      "林间新梢": {
+        "count": 2653,
+        "min_clearance_m": 1.467,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      },
+      "远岭深林": {
+        "count": 4681,
+        "min_clearance_m": 3.136,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      },
+      "远岭次生林": {
+        "count": 3648,
+        "min_clearance_m": 13.844,
+        "ground_misses": 0,
+        "projected_overlaps": 0
+      }
+    },
+    "surface_disturbance_frames": 5400
+  },
+  "sound": "6b1a08749d862f743a13aff4e07a957bf4ad5af57ccd12e6060d33ada2a5b28f",
+  "mixdown_samples_matched_per_channel": 8640000,
+  "padding_samples_per_channel": 512,
+  "launcher_frames": [
+    113,
+    890,
+    950,
+    1634,
+    2300,
+    4866
+  ],
+  "passed": true
+}

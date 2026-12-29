@@ -1,7 +1,7 @@
 {
   "scope": "模型几何与指定机位抽查，不能视作实测、结构安全或水力验证。",
   "model": "Madao.blend",
-  "sha256": "4e093e82d905932bc01d15e285695134f1b44cdb5fc0629b3dbcc3e916383a79",
+  "sha256": "9330b092c8f98388201ccbf21aeaee79af8bf86fa4c54af6cf622f20676d709f",
   "tested": 11139,
   "groups": {
     "下游双线引航路径": 966,

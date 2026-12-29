@@ -16,3 +16,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 /movie-export/
+/_cine/
+/_cycle/
+/audio/*.wav
+/audio/*.mp3
+/audio/source/
+/_github_publish/
+*.dat

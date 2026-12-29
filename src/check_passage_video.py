@@ -7,6 +7,11 @@ from passage_timing import frame,SHOTS,END
 root=Path(__file__).resolve().parents[1]
 movie=Path(sys.argv[1]) if len(sys.argv)>1 else root/'output/Madao-passage.mp4'
 metadata=movie.parent/'passage_movie.json' if len(sys.argv)>1 else root/'references/核验/passage_movie.json'
+if movie.name=='Madao-cycle.mp4':
+    from cycle_model import SHOTS as timeline,END as seconds
+    SHOTS=[(s[0],s[-1]) for s in timeline]
+    END=seconds*30
+    metadata=(root/'references'/'核验' if movie.parent.resolve()==root/'output' else movie.parent)/'cycle_movie.json'
 result=json.loads(metadata.read_text('utf8'))
 assert result['sha256']==hashlib.sha256(movie.read_bytes()).hexdigest()
 meta=json.loads(sp.check_output(['ffprobe','-v','error','-of','json','-show_chapters',str(movie)]))

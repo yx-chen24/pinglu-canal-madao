@@ -1,0 +1,4401 @@
+{
+  "file": "Madao.blend",
+  "blender": "4.5.18 LTS",
+  "units": "m",
+  "method": "World-space BVH rays against evaluated structural meshes of scene 01, including bevels.",
+  "scope": "Measures nominal model geometry. Does not validate as-built precision or hydraulic performance.",
+  "tolerance_m": 0.0005,
+  "lanes": [
+    {
+      "bank": "左岸",
+      "centre_y": 37.0,
+      "sections": [
+        {
+          "x": -86.37,
+          "main": [
+            {
+              "centre_y": 4.02,
+              "width": 6.600001,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": 37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": 28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        },
+        {
+          "x": -34.2,
+          "main": [
+            {
+              "centre_y": 4.02,
+              "width": 6.600001,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": 37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": 28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        },
+        {
+          "x": 34.2,
+          "main": [
+            {
+              "centre_y": 4.02,
+              "width": 6.600001,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": 37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": 28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        },
+        {
+          "x": 86.37,
+          "main": [
+            {
+              "centre_y": 4.020001,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": 37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": 28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": 45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "row_y": 28.5,
+          "slots": 48,
+          "cover_count": 48,
+          "zones": [
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -131.210007,
+                    -129.789993
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -126.709999,
+                    -125.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -122.209999,
+                    -120.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -117.709999,
+                    -116.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -113.209999,
+                    -111.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -108.709999,
+                    -107.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -104.209999,
+                    -102.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -99.709999,
+                    -98.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -95.209999,
+                    -93.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -90.709999,
+                    -89.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -86.209999,
+                    -84.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -81.709999,
+                    -80.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -130.5,
+                -126.0,
+                -121.5,
+                -117.0,
+                -112.5,
+                -108.0,
+                -103.5,
+                -99.0,
+                -94.5,
+                -90.0,
+                -85.5,
+                -81.0
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -60.709999,
+                    -59.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -56.209999,
+                    -54.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -51.709999,
+                    -50.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -47.209999,
+                    -45.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -42.709999,
+                    -41.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -38.209999,
+                    -36.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -33.709999,
+                    -32.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -29.209999,
+                    -27.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -24.709999,
+                    -23.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -20.209999,
+                    -18.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -15.71,
+                    -14.29
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -11.210001,
+                    -9.79
+                  ],
+                  "width_x": 1.420001,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -60.0,
+                -55.5,
+                -51.0,
+                -46.5,
+                -42.0,
+                -37.5,
+                -33.0,
+                -28.5,
+                -24.0,
+                -19.5,
+                -15.0,
+                -10.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.219999,
+                0.219999
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    9.79,
+                    11.21
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    14.289999,
+                    15.71
+                  ],
+                  "width_x": 1.420001,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    18.790001,
+                    20.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    23.290001,
+                    24.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    27.790001,
+                    29.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    32.290001,
+                    33.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    36.790001,
+                    38.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    41.290001,
+                    42.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    45.790001,
+                    47.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    50.290001,
+                    51.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    54.790001,
+                    56.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    59.290001,
+                    60.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                10.5,
+                15.0,
+                19.5,
+                24.0,
+                28.5,
+                33.0,
+                37.5,
+                42.0,
+                46.5,
+                51.0,
+                55.5,
+                60.0
+              ],
+              "widths_x": [
+                0.219999,
+                0.219999,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    80.290001,
+                    81.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    84.790001,
+                    86.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    89.290001,
+                    90.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    93.790001,
+                    95.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    98.290001,
+                    99.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    102.790001,
+                    104.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    107.290001,
+                    108.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    111.790001,
+                    113.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    116.290001,
+                    117.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    120.790001,
+                    122.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    125.290001,
+                    126.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    129.789993,
+                    131.210007
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                81.0,
+                85.5,
+                90.0,
+                94.5,
+                99.0,
+                103.5,
+                108.0,
+                112.5,
+                117.0,
+                121.5,
+                126.0,
+                130.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            }
+          ]
+        },
+        {
+          "row_y": 45.5,
+          "slots": 48,
+          "cover_count": 48,
+          "zones": [
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -131.210007,
+                    -129.789993
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -126.709999,
+                    -125.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -122.209999,
+                    -120.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -117.709999,
+                    -116.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -113.209999,
+                    -111.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -108.709999,
+                    -107.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -104.209999,
+                    -102.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -99.709999,
+                    -98.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -95.209999,
+                    -93.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -90.709999,
+                    -89.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -86.209999,
+                    -84.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -81.709999,
+                    -80.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -130.5,
+                -126.0,
+                -121.5,
+                -117.0,
+                -112.5,
+                -108.0,
+                -103.5,
+                -99.0,
+                -94.5,
+                -90.0,
+                -85.5,
+                -81.0
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -60.709999,
+                    -59.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -56.209999,
+                    -54.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -51.709999,
+                    -50.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -47.209999,
+                    -45.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -42.709999,
+                    -41.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -38.209999,
+                    -36.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -33.709999,
+                    -32.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -29.209999,
+                    -27.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -24.709999,
+                    -23.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -20.209999,
+                    -18.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -15.71,
+                    -14.29
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -11.21,
+                    -9.79
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -60.0,
+                -55.5,
+                -51.0,
+                -46.5,
+                -42.0,
+                -37.5,
+                -33.0,
+                -28.5,
+                -24.0,
+                -19.5,
+                -15.0,
+                -10.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.22,
+                0.219999
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    9.789998,
+                    11.21
+                  ],
+                  "width_x": 1.420002,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    14.29,
+                    15.71
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    18.790001,
+                    20.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    23.290001,
+                    24.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    27.790001,
+                    29.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    32.290001,
+                    33.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    36.790001,
+                    38.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    41.290001,
+                    42.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    45.790001,
+                    47.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    50.290001,
+                    51.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    54.790001,
+                    56.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    59.290001,
+                    60.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                10.499999,
+                15.0,
+                19.5,
+                24.0,
+                28.5,
+                33.0,
+                37.5,
+                42.0,
+                46.5,
+                51.0,
+                55.5,
+                60.0
+              ],
+              "widths_x": [
+                0.220001,
+                0.219999,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.500001,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    80.290001,
+                    81.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    84.790001,
+                    86.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    89.290001,
+                    90.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    93.790001,
+                    95.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    98.290001,
+                    99.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    102.790001,
+                    104.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    107.290001,
+                    108.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    111.790001,
+                    113.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    116.290001,
+                    117.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    120.790001,
+                    122.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    125.290001,
+                    126.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    129.789993,
+                    131.210007
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                81.0,
+                85.5,
+                90.0,
+                94.5,
+                99.0,
+                103.5,
+                108.0,
+                112.5,
+                117.0,
+                121.5,
+                126.0,
+                130.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            }
+          ]
+        }
+      ],
+      "pool_slab": [
+        {
+          "x": -86.37,
+          "y": 72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -86.37,
+          "y": 89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -86.37,
+          "y": 105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -34.2,
+          "y": 72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -34.2,
+          "y": 89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -34.2,
+          "y": 105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 34.2,
+          "y": 72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 34.2,
+          "y": 89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 34.2,
+          "y": 105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 86.37,
+          "y": 72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 86.37,
+          "y": 89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 86.37,
+          "y": 105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        }
+      ],
+      "slot_count": 96
+    },
+    {
+      "bank": "右岸",
+      "centre_y": -37.0,
+      "sections": [
+        {
+          "x": -86.37,
+          "main": [
+            {
+              "centre_y": -4.020001,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": -37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": -28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        },
+        {
+          "x": -34.2,
+          "main": [
+            {
+              "centre_y": -4.02,
+              "width": 6.600001,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": -37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": -28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        },
+        {
+          "x": 34.2,
+          "main": [
+            {
+              "centre_y": -4.02,
+              "width": 6.600001,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": -37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": -28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        },
+        {
+          "x": 86.37,
+          "main": [
+            {
+              "centre_y": -4.02,
+              "width": 6.600001,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -12.28,
+              "width": 6.6,
+              "height": 9.5,
+              "floor_z": 13.0,
+              "soffit_z": 22.5
+            }
+          ],
+          "longitudinal": {
+            "centre_y": -37.0,
+            "width": 6.0,
+            "height": 9.5,
+            "floor_z": 13.0,
+            "soffit_z": 22.5
+          },
+          "outlet": [
+            {
+              "centre_y": -28.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            },
+            {
+              "centre_y": -45.5,
+              "width": 5.0,
+              "height": 5.5,
+              "floor_z": 17.0,
+              "soffit_z": 22.5
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "row_y": -28.5,
+          "slots": 48,
+          "cover_count": 48,
+          "zones": [
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -131.210007,
+                    -129.789993
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -126.709999,
+                    -125.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -122.209999,
+                    -120.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -117.709999,
+                    -116.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -113.209999,
+                    -111.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -108.709999,
+                    -107.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -104.209999,
+                    -102.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -99.709999,
+                    -98.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -95.209999,
+                    -93.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -90.709999,
+                    -89.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -86.209999,
+                    -84.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -81.709999,
+                    -80.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -130.5,
+                -126.0,
+                -121.5,
+                -117.0,
+                -112.5,
+                -108.0,
+                -103.5,
+                -99.0,
+                -94.5,
+                -90.0,
+                -85.5,
+                -81.0
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -60.709999,
+                    -59.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -56.209999,
+                    -54.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -51.709999,
+                    -50.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -47.209999,
+                    -45.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -42.709999,
+                    -41.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -38.209999,
+                    -36.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -33.709999,
+                    -32.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -29.209999,
+                    -27.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -24.709999,
+                    -23.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -20.209999,
+                    -18.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -15.71,
+                    -14.29
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -11.210001,
+                    -9.79
+                  ],
+                  "width_x": 1.420001,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -60.0,
+                -55.5,
+                -51.0,
+                -46.5,
+                -42.0,
+                -37.5,
+                -33.0,
+                -28.5,
+                -24.0,
+                -19.5,
+                -15.0,
+                -10.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.219999,
+                0.219999
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    9.79,
+                    11.21
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    14.289999,
+                    15.71
+                  ],
+                  "width_x": 1.420001,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    18.790001,
+                    20.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    23.290001,
+                    24.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    27.790001,
+                    29.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    32.290001,
+                    33.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    36.790001,
+                    38.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    41.290001,
+                    42.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    45.790001,
+                    47.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    50.290001,
+                    51.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    54.790001,
+                    56.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    59.290001,
+                    60.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                10.5,
+                15.0,
+                19.5,
+                24.0,
+                28.5,
+                33.0,
+                37.5,
+                42.0,
+                46.5,
+                51.0,
+                55.5,
+                60.0
+              ],
+              "widths_x": [
+                0.219999,
+                0.219999,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    80.290001,
+                    81.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    84.790001,
+                    86.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    89.290001,
+                    90.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    93.790001,
+                    95.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    98.290001,
+                    99.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    102.790001,
+                    104.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    107.290001,
+                    108.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    111.790001,
+                    113.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    116.290001,
+                    117.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    120.790001,
+                    122.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    125.290001,
+                    126.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    129.789993,
+                    131.210007
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                81.0,
+                85.5,
+                90.0,
+                94.5,
+                99.0,
+                103.5,
+                108.0,
+                112.5,
+                117.0,
+                121.5,
+                126.0,
+                130.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            }
+          ]
+        },
+        {
+          "row_y": -45.5,
+          "slots": 48,
+          "cover_count": 48,
+          "zones": [
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -131.210007,
+                    -129.789993
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -126.709999,
+                    -125.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -122.209999,
+                    -120.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -117.709999,
+                    -116.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -113.209999,
+                    -111.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -108.709999,
+                    -107.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -104.209999,
+                    -102.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -99.709999,
+                    -98.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -95.209999,
+                    -93.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -90.709999,
+                    -89.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -86.209999,
+                    -84.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -81.709999,
+                    -80.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -130.5,
+                -126.0,
+                -121.5,
+                -117.0,
+                -112.5,
+                -108.0,
+                -103.5,
+                -99.0,
+                -94.5,
+                -90.0,
+                -85.5,
+                -81.0
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    -60.709999,
+                    -59.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -56.209999,
+                    -54.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -51.709999,
+                    -50.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -47.209999,
+                    -45.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -42.709999,
+                    -41.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -38.209999,
+                    -36.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -33.709999,
+                    -32.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -29.209999,
+                    -27.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -24.709999,
+                    -23.290001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -20.209999,
+                    -18.790001
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -15.71,
+                    -14.29
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    -11.21,
+                    -9.79
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                -60.0,
+                -55.5,
+                -51.0,
+                -46.5,
+                -42.0,
+                -37.5,
+                -33.0,
+                -28.5,
+                -24.0,
+                -19.5,
+                -15.0,
+                -10.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.22,
+                0.219999
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    9.789998,
+                    11.21
+                  ],
+                  "width_x": 1.420002,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    14.29,
+                    15.71
+                  ],
+                  "width_x": 1.42,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    18.790001,
+                    20.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    23.290001,
+                    24.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    27.790001,
+                    29.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    32.290001,
+                    33.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    36.790001,
+                    38.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    41.290001,
+                    42.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    45.790001,
+                    47.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    50.290001,
+                    51.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    54.790001,
+                    56.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    59.290001,
+                    60.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                10.499999,
+                15.0,
+                19.5,
+                24.0,
+                28.5,
+                33.0,
+                37.5,
+                42.0,
+                46.5,
+                51.0,
+                55.5,
+                60.0
+              ],
+              "widths_x": [
+                0.220001,
+                0.219999,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.500001,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            },
+            {
+              "covers": [
+                {
+                  "x_range": [
+                    80.290001,
+                    81.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    84.790001,
+                    86.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    89.290001,
+                    90.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    93.790001,
+                    95.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    98.290001,
+                    99.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    102.790001,
+                    104.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    107.290001,
+                    108.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    111.790001,
+                    113.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    116.290001,
+                    117.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    120.790001,
+                    122.209999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    125.290001,
+                    126.709999
+                  ],
+                  "width_x": 1.419998,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                },
+                {
+                  "x_range": [
+                    129.789993,
+                    131.210007
+                  ],
+                  "width_x": 1.420013,
+                  "length_y": 6.32,
+                  "top_z": 26.0,
+                  "rise": 1.0,
+                  "plate_thickness": 0.299999,
+                  "skirt_clearances": [
+                    0.450001,
+                    0.450001
+                  ]
+                }
+              ],
+              "centres_x": [
+                81.0,
+                85.5,
+                90.0,
+                94.5,
+                99.0,
+                103.5,
+                108.0,
+                112.5,
+                117.0,
+                121.5,
+                126.0,
+                130.5
+              ],
+              "widths_x": [
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001,
+                0.220001
+              ],
+              "lengths_y": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ],
+              "pitch_x": [
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5,
+                4.5
+              ]
+            }
+          ]
+        }
+      ],
+      "pool_slab": [
+        {
+          "x": -86.37,
+          "y": -72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -86.37,
+          "y": -89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -86.37,
+          "y": -105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -34.2,
+          "y": -72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -34.2,
+          "y": -89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": -34.2,
+          "y": -105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 34.2,
+          "y": -72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 34.2,
+          "y": -89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 34.2,
+          "y": -105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 86.37,
+          "y": -72.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 86.37,
+          "y": -89.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        },
+        {
+          "x": 86.37,
+          "y": -105.0,
+          "soffit_z": 46.849998,
+          "top_z": 48.650002,
+          "thickness": 1.800003
+        }
+      ],
+      "slot_count": 96
+    }
+  ],
+  "failed": [],
+  "checked": 3777,
+  "max_dimension_error_m": 1.3428e-05,
+  "scene": "01 ｜马道枢纽",
+  "water_to_gate": {
+    "locations": 70,
+    "min_x_embed_m": 0.17973,
+    "max_x_embed_m": 0.17978,
+    "scope": "Water termination inside upstream skin. Excludes joints, seals, dry faces and the low chamber below the upper sill."
+  },
+  "total_covers": 192,
+  "total_slots": 192,
+  "passed": true
+}

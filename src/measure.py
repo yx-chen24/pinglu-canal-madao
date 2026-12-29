@@ -2,6 +2,7 @@
 
 blender -b --factory-startup --python-exit-code 1 --python src/measure.py
 Append '-- --dry-run' to run the same geometric checks without writing JSON.
+Append '-- --check-cycle' to inspect _cycle/final.blend and write _cycle/measured.json.
 No construction modules, material labels or stored component dimensions are used.
 """
 import json
@@ -16,6 +17,9 @@ from mathutils.bvhtree import BVHTree
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = ROOT / ('references/核验/调试' if '--staging' in sys.argv else 'output') / 'Madao.blend'
 REPORT = (MODEL.parent if '--staging' in sys.argv else ROOT / 'references' / '核验') / 'measured.json'
+if '--check-cycle' in sys.argv:
+    MODEL = ROOT / '_cycle' / 'final.blend'
+    REPORT = MODEL.parent / 'measured.json'
 TOL = .0005     # Numerical geometry check only, not survey or fabrication accuracy.
 STEP = .0002    # Exit the just-hit surface before continuing the same ray.
 DRY = '--dry-run' in sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else False
@@ -92,23 +96,33 @@ def cross_section(tree, x, y, spec, key):
             'soffit_z': check(key+'/soffit',top,level+height)}
 
 
-def cover_zone(caps, y, interval, floor_z, key):
-    x0,x1 = interval
-    x = (x0+x1)/2
-    # Midspan between support piers. Probe the two skirts separately.
+def measure_cover(base, caps, y, interval, centre, floor_z, key):
+    # A separate cap spans each slot transversely. The two skirt beams follow
+    # its long sides. Measure midway between the supporting feet of each beam.
+    p, q = interval
+    x = (p+q)/2
     left, right = span(caps,(x,y,25.865),1)
+    check(key+'/axis_x',x-centre,0.)
+    check(key+'/axis_y',(left+right)/2,y)
     ztop = hit(caps,(x,y,29.),2,-1)
     soffit = hit(caps,(x,y,25.06),2,1)
-    clearances = [hit(caps,(x,q,25.06),2,1)-floor_z for q in (left+.125,right-.125)]
-    return {'x_range':[round(x0,6),round(x1,6)],'width':round(right-left,6),
+    clearances = []
+    for i, xx in enumerate((p+.13,q-.13)):
+        bed = hit(base,(xx,y,25.06),2,-1)
+        check(key+'/bed'+str(i),bed,floor_z)
+        bottom = hit(caps,(xx,y,25.06),2,1)
+        clearances.append(check(key+'/skirt'+str(i),bottom-bed,.45))
+    return {'x_range':[round(p,6),round(q,6)],
+            'width_x':check(key+'/width_x',q-p,1.42),
+            'length_y':check(key+'/length_y',right-left,6.32),
             'top_z':check(key+'/top',ztop,26.), 'rise':check(key+'/rise',ztop-floor_z,1.),
-            'plate_thickness':round(ztop-soffit,6),
-            'skirt_clearances':[check(key+'/skirt'+str(i),h,.45) for i,h in enumerate(clearances)]}
+            'plate_thickness':check(key+'/thickness',ztop-soffit,.30),
+            'skirt_clearances':clearances}
 
 
 def slots(base, caps, y, floor_z, key):
     # Do not use a list of expected hole centres. Discover every gap in the
-    # slab along X, then group the measured holes by actual cover extents.
+    # slab along X, then split the measured centres at the large gaps between banks.
     xs = xsections(base,y,23.71)
     gaps = list(zip(xs[1:-1:2],xs[2:-1:2]))
     check(key+'/slot_count',len(gaps),48,True)
@@ -119,18 +133,33 @@ def slots(base, caps, y, floor_z, key):
         if len(a)==len(xs):
             check(key+'/wall_alignment',max(abs(i-j) for i,j in zip(a,xs)),0.)
     edges = xsections(caps,y,25.865)
-    zones = list(zip(edges[0::2],edges[1::2]))
-    check(key+'/zone_count',len(zones),4,True)
-    table = []
-    for i, (p,q) in enumerate(zones,1):
+    covers = list(zip(edges[0::2],edges[1::2]))
+    check(key+'/cap_count',len(covers),len(gaps),True)
+    groups = []
+    prev = None
+    for a,b in gaps:
+        cx = (a+b)/2
+        if prev is None or cx-prev>1.5*4.5:
+            groups.append([])
+        groups[-1].append((a,b))
+        prev = cx
+    check(key+'/zone_count',len(groups),4,True)
+    table, used = [], set()
+    for i, group in enumerate(groups,1):
         zkey = f'{key}/zone{i}'
-        zone = cover_zone(caps,y,(p,q),floor_z,zkey)
-        group = [(a,b) for a,b in gaps if p<a<b<q]
+        zone = {'covers':[]}
         check(zkey+'/slot_count',len(group),12,True)
         centres, widths, lengths = [],[],[]
         for j,(a,b) in enumerate(group,1):
             skey = f'{zkey}/slot{j}'
             cx = (a+b)/2
+            row = [(p,q) for p,q in covers if p<a<b<q]
+            check(skey+'/cover_count',len(row),1,True)
+            if len(row)==1:
+                pair = row[0]
+                check(skey+'/exclusive_cover',int(pair not in used),1,True)
+                used.add(pair)
+                zone['covers'].append(measure_cover(base,caps,y,pair,cx,floor_z,skey+'/cap'))
             c,d = span(base,(cx,y,23.77),1)
             # A genuine through-slot reaches the gallery floor from above.
             check(skey+'/open_down',hit(base,(cx,y,25.2),2,-1),17.)
@@ -144,7 +173,8 @@ def slots(base, caps, y, floor_z, key):
                                 for j,(l,r) in enumerate(zip(centres,centres[1:]),1)]})
         table.append(zone)
     check(key+'/under_cover',sum(len(t['centres_x']) for t in table),len(gaps),True)
-    return {'row_y':round(y,6),'slots':len(gaps),'zones':table}
+    check(key+'/matched_covers',len(used),len(covers),True)
+    return {'row_y':round(y,6),'slots':len(gaps),'cover_count':len(covers),'zones':table}
 
 
 def measure_lane(side,sgn,central):
@@ -214,6 +244,8 @@ if __name__ == '__main__':
         for bank, sign in [('左岸',1),('右岸',-1)]:
             measure_lane(bank,sign,central)
         wet_edges()
+        report['total_covers'] = check('total_covers',sum(row['cover_count'] for lane in report['lanes']
+                                                     for row in lane['rows']),192,True)
         report['total_slots'] = check('total_slots',sum(l['slot_count'] for l in report['lanes']),192,True)
     except Exception as exc:
         report['failed'].append({'exception':repr(exc)})

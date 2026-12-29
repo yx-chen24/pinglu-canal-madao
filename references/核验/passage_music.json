@@ -1,0 +1,19 @@
+{
+  "file": "Madao-passage-music.mp4",
+  "sha256": "7d6f5db172e833b0df66b91ae9e2b9023ffa5854a14da3b15f4d6424123b2fb7",
+  "seconds": 90,
+  "frames": 2700,
+  "chapters": 16,
+  "chapters_match": true,
+  "video_stream_unchanged": true,
+  "video_hash": "SHA256=b87ea6061794e583306a61d5c0a987b51cffa293a6b15af62c098a24b4c1329a",
+  "full_decode": true,
+  "audio": "AAC stereo 48 kHz",
+  "lufs": -17.49,
+  "true_peak_dbtp": -3.16,
+  "range_lu": 9.4,
+  "source_music": "Sound · 原创器乐配乐，按影片分镜制作",
+  "source_music_sha256": "76e09d5e68e8049bea1bf9d1e81924b5fc51d5486e1bdfb31ba1fe49dad4fc9d",
+  "score_wav_sha256": "887722f41ef35cfc8af7c71417760458369c62a7262052eadd1bb610fb31a572",
+  "score_mp3_sha256": "dfc039375102ba60542da11dc14aaeead08d64c74899c2ce947baa03da7307f2"
+}

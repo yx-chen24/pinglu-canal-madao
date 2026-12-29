@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晨雾至夜航 · 马道枢纽</title>
+<style>
+:root{color-scheme:dark;--paper:#ebefee;--muted:#a6b5bd;--tide:#98e2d1;--edge:#30414a}
+*{box-sizing:border-box}body{margin:0;background:#0c1318;color:var(--paper);font:15px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}
+main{width:min(1536px,94%);margin:0 auto 4rem}
+header,.links,.caption,.bar,footer{display:flex;align-items:center;gap:1em;justify-content:space-between}
+header{padding:clamp(16px,3vh,42px) 0 21px}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2vw,32px);font-weight:540;letter-spacing:.07em}
+h2{font-size:clamp(21px,2.4vw,32px);font-weight:540;line-height:1.35;margin:.25em 0}
+.small,footer,.links,figcaption{font-size:13px;color:var(--muted)}
+.tag,small{color:var(--tide);font:13px/1.65 ui-monospace,Consolas,monospace;letter-spacing:.09em}
+a{text-decoration:none;color:var(--tide)}a:hover{text-decoration:underline}
+.links a:first-child{background:var(--tide);padding:9px 17px;border-radius:4px;color:#0b2526;font-weight:bold}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(248px,22%);gap:clamp(20px,2vw,34px);align-items:start}
+figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#111f26;border-radius:5px;--x:34%}
+figure>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+#base{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+figure label{position:absolute;inset:0;cursor:ew-resize}
+input[type=range]{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;margin:0;touch-action:pan-y}
+figure:focus-within{outline:2px solid var(--tide);outline-offset:3px}
+#rule{position:absolute;left:var(--x);height:100%;border-left:1px solid white;filter:drop-shadow(1px 0 3px #0007);pointer-events:none}
+#rule:before{content:"‹  ›";position:absolute;top:50%;left:0;transform:translate(-50%,-50%);border-radius:50%;line-height:36px;text-align:center;color:white;background:#071e22b8;border:1px solid white;width:36px;font-size:17px}
+figcaption{position:absolute;top:14px;padding:.24em .77em;background:#0e1c24ca;color:white;border-radius:3px;pointer-events:none}
+#old{left:14px}#now{right:14px}
+.bar{gap:5px;margin:12px 0;flex-wrap:wrap}
+button{font:inherit;color:var(--paper);cursor:pointer;border:1px solid var(--edge);border-radius:4px;background:#152127;padding:7px 14px;transition:.12s}
+button[aria-pressed=true]{color:var(--tide);background:#193735;border-color:#64b3a5}button:hover{border-color:var(--tide);color:var(--tide)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--tide)}
+#nav{display:grid;gap:8px;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:14px}
+#nav button{padding:2px;overflow:hidden;font-size:13px;line-height:2.1}
+#nav img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+aside{padding-top:1vw}.desc{color:#ccdadf;margin:.8em 0 1.5em;min-height:5.5em}
+hr{border:none;border-top:1px solid var(--edge);margin:19px 0}
+#nums{font:14px Consolas,monospace;color:var(--muted)}
+aside .bar button{width:46%;font-size:14px}
+footer{margin-top:30px;border-top:1px solid var(--edge);padding-top:20px;align-items:flex-start}
+[hidden]{display:none!important}
+@media(max-width:940px){.layout{grid-template-columns:1fr;gap:8px}#nav{grid-template-columns:repeat(5,1fr)}aside{padding-top:4px}aside .bar button{width:auto}.desc{min-height:auto;margin:.4em 0}.caption{flex-wrap:wrap}aside hr,aside .small{display:none}header{align-items:flex-start}.links{gap:8px;flex-wrap:wrap;justify-content:flex-end}.links a:first-child{padding:6px 9px}.small{font-size:12px}}
+@media(max-width:580px){#nav{grid-template-columns:repeat(3,1fr)}.links a:last-child,.bar .small{display:none}footer{flex-wrap:wrap}header{gap:3px}button{padding:5px 8px;font-size:13px}header .tag{font-size:10px}.links a:first-child{font-size:12px}}
+</style>
+<main>
+<header><div><div class="tag">平陆运河　 /　 马道枢纽　 /　 06</div><h1>晨雾至夜航</h1></div>
+<nav class="links"><a href="https://github.com/yx-chen24/pinglu-canal-madao/releases/download/v2.0.0/Madao-cinema.mp4">▶　观看 30 秒短片</a><a href="https://github.com/yx-chen24/pinglu-canal-madao/releases/download/v2.0.0/Madao-audio.zip">下载音频包</a></nav></header>
+<div class="layout">
+<section>
+<figure id="stage">
+<img id="hero" alt="当前渲染"><img id="base" alt="同机位调整前">
+<figcaption id="old">调整前</figcaption><figcaption id="now">当前渲染</figcaption>
+<label id="drag"><span id="rule"></span><input id="slider" aria-label="调整前画面占比" type="range" min="0" max="100" step=".1" value="34"></label>
+</figure>
+<div class="bar"><div id="compare"><button data-p="100">调整前</button> <button data-p="50">左右对照</button> <button data-p="0">调整后</button></div>
+<span class="small" id="hint">拖动分界线比较同一帧</span><a id="large" target="_blank" rel="noopener">查看原图 ↗</a></div>
+</section>
+<aside>
+<div class="caption"><small id="frame"></small><span id="nums"></span></div>
+<h2 id="title"></h2><p id="desc" class="desc"></p>
+<div class="bar"><button id="prev" aria-label="上一个机位">←　上一张</button> <button id="next" aria-label="下一个机位">下一张　→</button></div>
+<hr>
+<div class="small"><p>在 Blender 启动器的「核对视角」菜单中进入 06，按此处的帧号定位，再按 F12。标有「特写」的照片需先切换到同名机位。</p><br><p>双向通航的水位与闸门动作沿用原时间轴。光照变化经过压缩，两段工程横剖保持日光。</p></div>
+</aside>
+</div>
+<section aria-label="选择镜头" id="nav"></section>
+<footer><p>画面由 Blender Cycles 渲染。植被、灯位和巡检布置为场景还原，水流为表面视觉模拟。环境声由 Sound 合成。</p><a href="https://github.com/yx-chen24/pinglu-canal-madao/releases/download/v2.0.0/Madao.blend">下载 Blender 工程 ↗</a></footer>
+</main>
+<script>
+const items=[
+ [83,'晨雾全景','沿上游引航道看向双线船闸。近处保留船和导航墙的轮廓，远处丘陵与村庄随距离逐渐隐入雾中。',1],
+ [220,'船艉水纹','看船艉两股螺旋桨扰动和两舷散开的短波。船减速时，泡沫随航速衰减，岸边保留细碎波纹。',1],
+ [384,'上闸首','门叶开启时，水面的局部涡纹跟随门端移动。地面接缝与门机投影可以帮助判断闸门尺度。',1],
+ [890,'测量组','全站仪架在中墩检修道。观测员与记录员身边有皮卡、工具箱和反光锥。人物、车辆可在「06 运维现场」集合内单独编辑。',0,'测量组'],
+ [950,'巡检车','闸顶另一侧布置工程车、检修箱和两名工作人员。车辆为静态驻车状态。',0,'巡检车'],
+ [1591,'船随水降','从船头看两侧闸墙，观察模板接缝、阴缝、局部锈色和竖向挂流。湿润区域随闸室水位变化。',1],
+ [1634,'消落带','低机位贴近水面。可以对照浮式系船柱、刚露出的深色湿痕和上方较干的混凝土。',0,'消落带'],
+ [2300,'暮光出桥','下行船刚驶出交通桥。夕阳在船舷一侧形成断续的亮带，桥下仍保留深色阴影。',1],
+ [3130,'暮色进闸','上行船经过下游引航道，驶向交通桥。留意弧形护坡和导航墙附近的水色差别。','进闸'],
+ [4460,'夜间启闸','门架灯在闸首投下明暗交错的反光。此时上游补水已经结束，上闸门正在开启。'],
+ [4565,'闸室夜航','冷白色闸墙灯与暖色舷窗分开照明，门架投光映在前方的水面上。'],
+ [4866,'引航道夜航','上行船驶出闸首。灯杆向航道投光，驾驶台与甲板灯随船移动。注意分隔墙两侧高光的方向。','出闸'],
+ [5350,'夜色全景','从上游回看两线船闸、高杆灯和边坡。沿船行方向能看到照明范围的变化。',1]
+];
+const $=id=>document.getElementById(id),url=o=>'光影/'+o[1]+'.jpg';
+let index=11,split=34;
+function slide(v){
+ split=+v;$('slider').value=v;$('stage').style.setProperty('--x',v+'%');
+ $('old').hidden=!items[index][3]||split<18;$('now').hidden=!!items[index][3]&&split>82;
+ document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.p===split)));
+}
+function show(n){
+ index=(n+items.length)%items.length;let o=items[index],before=o[3];
+ $('hero').src=url(o);$('hero').alt=o[1];$('large').href=url(o);
+ if(before)$('base').src=before===1?'光影/原_'+o[1]+'.jpg':'双向通航/'+before+'.jpg';
+ for(const id of ['drag','base','compare'])$(id).hidden=!before;
+ $('hint').textContent=before?'拖动分界线比较同一帧':'独立画面　·　1920 × 1080';
+ $('frame').textContent='第 '+o[0]+' 帧　'+(o[4]?'特写':'分镜');
+ $('nums').textContent=String(index+1).padStart(2,'0')+' / '+items.length;
+ $('title').textContent=o[1];$('desc').textContent=o[2];
+ [...$('nav').children].forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));
+ slide(split);history.replaceState(null,'','#'+o[0]);
+}
+items.forEach((o,i)=>{const el=document.createElement('button');const img=new Image();img.src=url(o);img.alt='';el.append(img,o[1]);el.onclick=()=>show(i);$('nav').appendChild(el)});
+$('slider').oninput=e=>slide(e.target.value);$('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1);
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>slide(b.dataset.p));
+document.onkeydown=e=>{if(e.target===$('slider'))return;if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)};
+let hash=items.findIndex(x=>x[0]===+location.hash.slice(1));show(hash<0?11:hash);
+</script>
+</html>

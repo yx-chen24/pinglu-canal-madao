@@ -1,0 +1,117 @@
+{
+  "sha256": "fcb668a3ff4f9dd60a3e10a2b7205219a1b75be5486a70eb19c0d0c77879bedc",
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "30/1",
+    "duration": "30.000000",
+    "nb_read_frames": "900"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "duration": "30.000000",
+    "nb_read_frames": "1407",
+    "decoded_peak_dBFS": -4.8
+  },
+  "cuts": [
+    {
+      "scene_frame": 41,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.846,
+      "max_source_abs_error_RGB_255": 3.953,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 196,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.805,
+      "max_source_abs_error_RGB_255": 3.927,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 369,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 4.039,
+      "max_source_abs_error_RGB_255": 4.16,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 792,
+      "detail": "测量组",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 4.005,
+      "max_source_abs_error_RGB_255": 4.179,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 1566,
+      "detail": "消落带",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.758,
+      "max_source_abs_error_RGB_255": 3.837,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 2265,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.722,
+      "max_source_abs_error_RGB_255": 3.817,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 2906,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.69,
+      "max_source_abs_error_RGB_255": 3.811,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 4559,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.758,
+      "max_source_abs_error_RGB_255": 3.787,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 4837,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.84,
+      "max_source_abs_error_RGB_255": 3.88,
+      "decoded_motion_pass": true
+    },
+    {
+      "scene_frame": 5308,
+      "detail": "",
+      "rendered": 31,
+      "seconds": 3,
+      "mean_source_abs_error_RGB_255": 3.861,
+      "max_source_abs_error_RGB_255": 3.891,
+      "decoded_motion_pass": true
+    }
+  ],
+  "interpolation": "Cycles 10 fps → optical flow 30 fps within each shot",
+  "passed": true,
+  "preview_sound_correlation": 0.996412
+}

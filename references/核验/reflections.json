@@ -1,0 +1,442 @@
+{
+  "method": "在指定世界坐标范围内筛选引航道材质平面，剔除边缘像素。以合成雾、降噪和显示变换前的 Cycles 线性亮度计，反射份额为 sum(Y((GlossDir + GlossInd) × GlossCol)) / sum(Y(Combined))。数值为本模型特定天气与机位的渲染结果，不能解释为现场测量或水的固有反射率。",
+  "samples_per_pixel": 32,
+  "long_side_px": 1200,
+  "bounds_m_x_min_max_y_min_max_z": {
+    "upper_channel": [
+      -730,
+      -375,
+      -54,
+      54,
+      62.1
+    ],
+    "lower_channel": [
+      375,
+      730,
+      -54,
+      54,
+      35.0
+    ],
+    "lower_pier": [
+      324,
+      540,
+      91,
+      178,
+      35.0
+    ],
+    "island": [
+      301,
+      344,
+      117,
+      192,
+      35.0
+    ],
+    "upper_centre": [
+      -585,
+      -505,
+      -33,
+      33,
+      62.1
+    ],
+    "lower_centre": [
+      475,
+      545,
+      -33,
+      33,
+      35.0
+    ],
+    "bend_upstream": [
+      -1040,
+      -755,
+      -66,
+      58,
+      62.1
+    ],
+    "bend_downstream": [
+      758,
+      1100,
+      -64,
+      64,
+      35.0
+    ]
+  },
+  "model": {
+    "sha256": "f51bc4326ef76860d1469b94e724d2f5c0bb63bca5edc1a8958edbf5e1718de7",
+    "views": {
+      "F": {
+        "upper_channel": {
+          "water_pixels": 4821,
+          "mean_Y": 0.194585,
+          "glossy_Y": 0.081449,
+          "glossy_fraction": 0.41858
+        },
+        "lower_channel": {
+          "water_pixels": 27319,
+          "mean_Y": 0.163222,
+          "glossy_Y": 0.028806,
+          "glossy_fraction": 0.17648
+        },
+        "lower_pier": {
+          "water_pixels": 13873,
+          "mean_Y": 0.157727,
+          "glossy_Y": 0.02794,
+          "glossy_fraction": 0.17714
+        },
+        "island": {
+          "water_pixels": 963,
+          "mean_Y": 0.151928,
+          "glossy_Y": 0.02484,
+          "glossy_fraction": 0.1635
+        },
+        "upper_centre": {
+          "water_pixels": 661,
+          "mean_Y": 0.19578,
+          "glossy_Y": 0.079377,
+          "glossy_fraction": 0.40544
+        },
+        "lower_centre": {
+          "water_pixels": 4630,
+          "mean_Y": 0.163189,
+          "glossy_Y": 0.028832,
+          "glossy_fraction": 0.17668
+        },
+        "bend_upstream": {
+          "water_pixels": 2638,
+          "mean_Y": 0.165334,
+          "glossy_Y": 0.065495,
+          "glossy_fraction": 0.39614
+        }
+      },
+      "Y3": {
+        "lower_channel": {
+          "water_pixels": 37898,
+          "mean_Y": 0.216837,
+          "glossy_Y": 0.125582,
+          "glossy_fraction": 0.57916
+        },
+        "lower_pier": {
+          "water_pixels": 36697,
+          "mean_Y": 0.177413,
+          "glossy_Y": 0.085373,
+          "glossy_fraction": 0.48121
+        },
+        "island": {
+          "water_pixels": 5529,
+          "mean_Y": 0.162864,
+          "glossy_Y": 0.060656,
+          "glossy_fraction": 0.37243
+        },
+        "lower_centre": {
+          "water_pixels": 3738,
+          "mean_Y": 0.222378,
+          "glossy_Y": 0.140325,
+          "glossy_fraction": 0.63102
+        },
+        "bend_downstream": {
+          "water_pixels": 2626,
+          "mean_Y": 0.217495,
+          "glossy_Y": 0.153187,
+          "glossy_fraction": 0.70432
+        }
+      },
+      "S": {
+        "upper_channel": {
+          "water_pixels": 56492,
+          "mean_Y": 0.19066,
+          "glossy_Y": 0.063955,
+          "glossy_fraction": 0.33544
+        },
+        "upper_centre": {
+          "water_pixels": 5203,
+          "mean_Y": 0.202456,
+          "glossy_Y": 0.080928,
+          "glossy_fraction": 0.39973
+        },
+        "bend_upstream": {
+          "water_pixels": 49991,
+          "mean_Y": 0.155888,
+          "glossy_Y": 0.0237,
+          "glossy_fraction": 0.15203
+        },
+        "bend_downstream": {
+          "water_pixels": 360,
+          "mean_Y": 0.185776,
+          "glossy_Y": 0.115356,
+          "glossy_fraction": 0.62094
+        }
+      },
+      "A": {
+        "upper_channel": {
+          "water_pixels": 18555,
+          "mean_Y": 0.181921,
+          "glossy_Y": 0.045545,
+          "glossy_fraction": 0.25035
+        },
+        "lower_channel": {
+          "water_pixels": 30393,
+          "mean_Y": 0.264013,
+          "glossy_Y": 0.116266,
+          "glossy_fraction": 0.44038
+        },
+        "lower_pier": {
+          "water_pixels": 11117,
+          "mean_Y": 0.169696,
+          "glossy_Y": 0.037702,
+          "glossy_fraction": 0.22218
+        },
+        "island": {
+          "water_pixels": 1394,
+          "mean_Y": 0.134246,
+          "glossy_Y": 0.01683,
+          "glossy_fraction": 0.12537
+        },
+        "upper_centre": {
+          "water_pixels": 2784,
+          "mean_Y": 0.185326,
+          "glossy_Y": 0.045382,
+          "glossy_fraction": 0.24488
+        },
+        "lower_centre": {
+          "water_pixels": 6692,
+          "mean_Y": 0.364389,
+          "glossy_Y": 0.221753,
+          "glossy_fraction": 0.60856
+        },
+        "bend_upstream": {
+          "water_pixels": 267,
+          "mean_Y": 0.174692,
+          "glossy_Y": 0.045163,
+          "glossy_fraction": 0.25853
+        }
+      },
+      "X": {
+        "upper_channel": {
+          "water_pixels": 932,
+          "mean_Y": 0.189701,
+          "glossy_Y": 0.12785,
+          "glossy_fraction": 0.67395
+        },
+        "lower_channel": {
+          "water_pixels": 396,
+          "mean_Y": 0.180334,
+          "glossy_Y": 0.055993,
+          "glossy_fraction": 0.3105
+        },
+        "lower_pier": {
+          "water_pixels": 121173,
+          "mean_Y": 0.160701,
+          "glossy_Y": 0.035948,
+          "glossy_fraction": 0.22369
+        },
+        "island": {
+          "water_pixels": 11766,
+          "mean_Y": 0.150191,
+          "glossy_Y": 0.038913,
+          "glossy_fraction": 0.25909
+        },
+        "upper_centre": {
+          "water_pixels": 201,
+          "mean_Y": 0.18225,
+          "glossy_Y": 0.116219,
+          "glossy_fraction": 0.63769
+        },
+        "bend_upstream": {
+          "water_pixels": 504,
+          "mean_Y": 0.159548,
+          "glossy_Y": 0.097774,
+          "glossy_fraction": 0.61282
+        }
+      }
+    }
+  },
+  "before": {
+    "sha256": "eddb010b0791f4a0d7ccf9a1394885e3c8eb3a1fd43509df8581c6f79741ff33",
+    "views": {
+      "F": {
+        "upper_channel": {
+          "water_pixels": 4821,
+          "mean_Y": 0.172265,
+          "glossy_Y": 0.071841,
+          "glossy_fraction": 0.41704
+        },
+        "lower_channel": {
+          "water_pixels": 27319,
+          "mean_Y": 0.127659,
+          "glossy_Y": 0.006327,
+          "glossy_fraction": 0.04956
+        },
+        "lower_pier": {
+          "water_pixels": 13873,
+          "mean_Y": 0.125507,
+          "glossy_Y": 0.007139,
+          "glossy_fraction": 0.05688
+        },
+        "island": {
+          "water_pixels": 963,
+          "mean_Y": 0.123962,
+          "glossy_Y": 0.014816,
+          "glossy_fraction": 0.11952
+        },
+        "upper_centre": {
+          "water_pixels": 661,
+          "mean_Y": 0.170163,
+          "glossy_Y": 0.073557,
+          "glossy_fraction": 0.43228
+        },
+        "lower_centre": {
+          "water_pixels": 4630,
+          "mean_Y": 0.125017,
+          "glossy_Y": 0.006237,
+          "glossy_fraction": 0.04989
+        },
+        "bend_upstream": {
+          "water_pixels": 2638,
+          "mean_Y": 0.185526,
+          "glossy_Y": 0.091247,
+          "glossy_fraction": 0.49183
+        }
+      },
+      "Y3": {
+        "lower_channel": {
+          "water_pixels": 37898,
+          "mean_Y": 0.233436,
+          "glossy_Y": 0.151349,
+          "glossy_fraction": 0.64835
+        },
+        "lower_pier": {
+          "water_pixels": 36697,
+          "mean_Y": 0.18953,
+          "glossy_Y": 0.103813,
+          "glossy_fraction": 0.54774
+        },
+        "island": {
+          "water_pixels": 5529,
+          "mean_Y": 0.154589,
+          "glossy_Y": 0.068539,
+          "glossy_fraction": 0.44336
+        },
+        "lower_centre": {
+          "water_pixels": 3738,
+          "mean_Y": 0.270917,
+          "glossy_Y": 0.19804,
+          "glossy_fraction": 0.731
+        },
+        "bend_downstream": {
+          "water_pixels": 2626,
+          "mean_Y": 0.259083,
+          "glossy_Y": 0.198901,
+          "glossy_fraction": 0.76771
+        }
+      },
+      "S": {
+        "upper_channel": {
+          "water_pixels": 56492,
+          "mean_Y": 0.171218,
+          "glossy_Y": 0.060381,
+          "glossy_fraction": 0.35265
+        },
+        "upper_centre": {
+          "water_pixels": 5203,
+          "mean_Y": 0.185495,
+          "glossy_Y": 0.086869,
+          "glossy_fraction": 0.46831
+        },
+        "bend_upstream": {
+          "water_pixels": 49991,
+          "mean_Y": 0.140177,
+          "glossy_Y": 0.016046,
+          "glossy_fraction": 0.11447
+        },
+        "bend_downstream": {
+          "water_pixels": 360,
+          "mean_Y": 0.210198,
+          "glossy_Y": 0.14746,
+          "glossy_fraction": 0.70153
+        }
+      },
+      "A": {
+        "upper_channel": {
+          "water_pixels": 18555,
+          "mean_Y": 0.128636,
+          "glossy_Y": 0.011813,
+          "glossy_fraction": 0.09183
+        },
+        "lower_channel": {
+          "water_pixels": 30393,
+          "mean_Y": 0.131688,
+          "glossy_Y": 0.005968,
+          "glossy_fraction": 0.04532
+        },
+        "lower_pier": {
+          "water_pixels": 11117,
+          "mean_Y": 0.126614,
+          "glossy_Y": 0.007896,
+          "glossy_fraction": 0.06236
+        },
+        "island": {
+          "water_pixels": 1394,
+          "mean_Y": 0.110555,
+          "glossy_Y": 0.008064,
+          "glossy_fraction": 0.07294
+        },
+        "upper_centre": {
+          "water_pixels": 2784,
+          "mean_Y": 0.124555,
+          "glossy_Y": 0.011939,
+          "glossy_fraction": 0.09585
+        },
+        "lower_centre": {
+          "water_pixels": 6692,
+          "mean_Y": 0.129418,
+          "glossy_Y": 0.005994,
+          "glossy_fraction": 0.04631
+        },
+        "bend_upstream": {
+          "water_pixels": 267,
+          "mean_Y": 0.132953,
+          "glossy_Y": 0.01501,
+          "glossy_fraction": 0.1129
+        }
+      },
+      "X": {
+        "upper_channel": {
+          "water_pixels": 932,
+          "mean_Y": 0.209919,
+          "glossy_Y": 0.153361,
+          "glossy_fraction": 0.73057
+        },
+        "lower_channel": {
+          "water_pixels": 396,
+          "mean_Y": 0.14235,
+          "glossy_Y": 0.031692,
+          "glossy_fraction": 0.22264
+        },
+        "lower_pier": {
+          "water_pixels": 121173,
+          "mean_Y": 0.129332,
+          "glossy_Y": 0.016812,
+          "glossy_fraction": 0.12999
+        },
+        "island": {
+          "water_pixels": 11766,
+          "mean_Y": 0.135769,
+          "glossy_Y": 0.036677,
+          "glossy_fraction": 0.27014
+        },
+        "upper_centre": {
+          "water_pixels": 201,
+          "mean_Y": 0.207081,
+          "glossy_Y": 0.151981,
+          "glossy_fraction": 0.73392
+        },
+        "bend_upstream": {
+          "water_pixels": 504,
+          "mean_Y": 0.181942,
+          "glossy_Y": 0.122029,
+          "glossy_fraction": 0.6707
+        }
+      }
+    }
+  },
+  "conditions": "两次测量使用同一几何、相机、像素范围和采样数。修改项包括水面材质以及天空和太阳的同步旋转，不能把变化全部归因于某个材质参数。"
+}

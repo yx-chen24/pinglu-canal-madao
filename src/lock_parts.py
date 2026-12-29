@@ -99,15 +99,19 @@ def conduits(P, path, L, s, B, sec, stage=None):
             b.block(conc,start,x-.11,s*(c-2.5),s*(c+2.5),22.5,25.)
             start=x+.11
         b.block(conc,start,L,s*(c-2.5),s*(c+2.5),22.5,25.)
-        # The skirts end 0.45 m above the slab. Pier spacing and
-        # plate thickness are approximate; the indicated crest is 26.00.
-        for centre in ((0.,) if sec else starts):
-            half=L if sec else 27.
-            cap.block(conc,centre-half,centre+half,s*(c-3.08),s*(c+3.08),25.75,26.)
-            for j in (-1,1):
-                cap.block(deep,centre-half,centre+half,s*(c+j*2.83),s*(c+j*3.08),25.45,25.75)
-                for i in range(-3 if sec else -5,4 if sec else 6,2):
-                    cap.box(deep,(centre+4.5*i,s*(c+j*2.81),25.225),(.31,.37,.45))
+        # Each slot has its own transverse cover. Plate and skirt levels
+        # follow the paper, the footprint follows the close-up in CCTV-6.
+        from cycle_model import Part,cover,HEX,ICE
+        tile=Part(3,'支孔盖板')
+        for x in xx:cover(tile,x,s*c)
+        for mat,keep in ((conc,True),(deep,False)):
+            ids={};verts=[];faces=[]
+            for face,col in zip(tile.f,tile.c):
+                if (col==HEX(ICE))!=keep:continue
+                for i in face:
+                    if i not in ids:ids[i]=len(verts);verts.append(tile.v[i])
+                faces.append(tuple(ids[i] for i in face))
+            cap.add(mat,verts,faces)
     for yy,sg in ((20,1),(54,-1)):
         prism(b,[(yy,25),(yy+sg,25),(yy,26.8)])
     if sec:
